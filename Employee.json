@@ -1,0 +1,123 @@
+{"employees":[
+  {
+    "id": "EMP001",
+    "name": "Aarav Sharma",
+    "department": "Engineering",
+    "designation": "Senior Software Engineer",
+    "salary": 1450000,
+    "location": "Hyderabad"
+  },
+  {
+    "id": "EMP002",
+    "name": "Priya Nair",
+    "department": "Product Management",
+    "designation": "Product Manager",
+    "salary": 1800000,
+    "location": "Bengaluru"
+  },
+  {
+    "id": "EMP003",
+    "name": "Rohan Verma",
+    "department": "Design",
+    "designation": "UI/UX Designer",
+    "salary": 950000,
+    "location": "Mumbai"
+  },
+  {
+    "id": "EMP004",
+    "name": "Ananya Reddy",
+    "department": "Human Resources",
+    "designation": "HR Business Partner",
+    "salary": 850000,
+    "location": "Hyderabad"
+  },
+  {
+    "id": "EMP005",
+    "name": "Vikramaditya Singh",
+    "department": "Data Science",
+    "designation": "Lead Data Analyst",
+    "salary": 1600000,
+    "location": "Pune"
+  },
+  {
+    "id": "EMP006",
+    "name": "Meera Iyer",
+    "department": "Engineering",
+    "designation": "Frontend Developer",
+    "salary": 1100000,
+    "location": "Chennai"
+  },
+  {
+    "id": "EMP007",
+    "name": "Siddharth Malhotra",
+    "department": "Sales",
+    "designation": "Enterprise Account Executive",
+    "salary": 1350000,
+    "location": "Gurugram"
+  },
+  {
+    "id": "EMP008",
+    "name": "Kavita Deshmukh",
+    "department": "Finance",
+    "designation": "Financial Controller",
+    "salary": 1750000,
+    "location": "Mumbai"
+  },
+  {
+    "id": "EMP009",
+    "name": "Arjun Menon",
+    "department": "Engineering",
+    "designation": "DevOps Engineer",
+    "salary": 1400000,
+    "location": "Bengaluru"
+  },
+  {
+    "id": "EMP010",
+    "name": "Sneha Kulkarni",
+    "department": "Marketing",
+    "designation": "Digital Marketing Lead",
+    "salary": 1050000,
+    "location": "Pune"
+  },
+  {
+    "id": "EMP011",
+    "name": "Karthik Subramanian",
+    "department": "Quality Assurance",
+    "designation": "QA Automation Lead",
+    "salary": 1200000,
+    "location": "Hyderabad"
+  },
+  {
+    "id": "EMP012",
+    "name": "Neha Gupta",
+    "department": "Operations",
+    "designation": "Operations Manager",
+    "salary": 1150000,
+    "location": "Noida"
+  },
+  {
+    "id": "EMP013",
+    "name": "Rahul Chatterjee",
+    "department": "Engineering",
+    "designation": "Engineering Manager",
+    "salary": 2400000,
+    "location": "Bengaluru"
+  },
+  {
+    "id": "EMP014",
+    "name": "Divya Krishnan",
+    "department": "Customer Success",
+    "designation": "Customer Success Specialist",
+    "salary": 780000,
+    "location": "Chennai"
+  },
+  {
+    "id": "EMP015",
+    "name": "Aditya Joshi",
+    "department": "Security",
+    "designation": "Information Security Analyst",
+    "salary": 1300000,
+    "location": "Hyderabad"
+  }
+  ]
+}
